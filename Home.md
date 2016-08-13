@@ -1,9 +1,11 @@
 Progress
 - [x] Add and remove vertices
 - [x] Add and remove edges
-- [ ] Solve IndexSlot issues
 - [ ] Text vertices
 - [ ] Text sidebar
 - [ ] Save to adele
 - [ ] Load from adele
 - [ ] Help text
+
+Issues:
+- How do I delete nodes from Conrod's internal state graph when I'm done with them?
