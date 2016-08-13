@@ -8,4 +8,4 @@ Progress
 - [ ] Help text
 
 Issues:
-- How do I delete nodes from Conrod's internal state graph when I'm done with them?
+- How do I delete nodes from Conrod's retained state graph when I'm done with them?
