@@ -1,7 +1,7 @@
 Progress
 - [x] Add and remove vertices
 - [x] Add and remove edges
-- [ ] Text vertices
+- [x] Vertex labels
 - [ ] Text sidebar
 - [ ] Save to adele
 - [ ] Load from adele
