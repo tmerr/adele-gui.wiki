@@ -3,7 +3,7 @@ Progress
 - [x] Add and remove edges
 - [x] Vertex labels
 - [x] Text sidebar for types
-- [x] Text sidebar for graph
+- [ ] Text sidebar for graph
 - [ ] Save to adele
 - [ ] Load from adele
 - [ ] Help text
